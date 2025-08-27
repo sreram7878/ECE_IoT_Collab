@@ -1,1 +1,2 @@
 IoT Project Notes 
+Added NodeMCU setup instructions 
